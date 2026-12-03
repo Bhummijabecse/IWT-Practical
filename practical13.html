@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Delicious Food Corner</title>
+
+    <style>
+
+        /* Universal Selector */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #fff8f0;
+        }
+
+        /* Header */
+        header {
+            background-color: darkred;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        /* Main Heading */
+        .heading {
+            text-align: center;
+            margin: 30px;
+        }
+
+        /* Flexbox Container */
+        .menu {
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            align-items: stretch;
+            flex-wrap: wrap;
+            gap: 25px;
+            padding: 20px;
+        }
+
+        /* Food Cards */
+        .food-card {
+            background-color: white;
+            width: 250px;
+            flex: 1 1 220px;
+            max-width: 280px;
+            padding: 15px;
+            border: 2px solid #ddd;
+            border-radius: 10px;
+            text-align: center;
+        }
+
+        /* Food Images */
+        .food-card img {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        /* Food Details */
+        .food-card h3 {
+            margin: 12px 0;
+        }
+
+        .food-card p {
+            color: #555;
+            margin: 10px 0;
+        }
+
+        .food-card h4 {
+            color: green;
+            margin: 10px;
+        }
+
+        /* Button */
+        button {
+            background-color: darkred;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 600px) {
+
+            .menu {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .food-card {
+                width: 100%;
+                max-width: 350px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Delicious Food Corner</h1>
+        <p>Fresh Food, Great Taste!</p>
+    </header>
+
+    <h2 class="heading">Our Food Menu</h2>
+
+    <div class="menu">
+
+        <div class="food-card">
+            <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=500" alt="Pizza">
+
+            <h3>Cheese Pizza</h3>
+            <p>Delicious pizza with extra cheese.</p>
+            <h4>Price: ₹249</h4>
+
+            <button>Order Now</button>
+        </div>
+
+        <div class="food-card">
+            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=500" alt="Burger">
+
+            <h3>Veg Burger</h3>
+            <p>Crispy burger with fresh vegetables.</p>
+            <h4>Price: ₹149</h4>
+
+            <button>Order Now</button>
+        </div>
+
+        <div class="food-card">
+            <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=500" alt="Pasta">
+
+            <h3>White Sauce Pasta</h3>
+            <p>Creamy pasta with delicious sauce.</p>
+            <h4>Price: ₹199</h4>
+
+            <button>Order Now</button>
+        </div>
+
+        <div class="food-card">
+            <img src="https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=500" alt="Noodles">
+
+            <h3>Hakka Noodles</h3>
+            <p>Spicy noodles with fresh vegetables.</p>
+            <h4>Price: ₹179</h4> 
+
+            <button>Order Now</button>
+        </div>
+
+    </div>
+
+</body>
+</html>

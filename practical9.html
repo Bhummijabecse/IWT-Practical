@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+          content="Accessible College Student Portal">
+    <title>Accessible Student Portal</title>
+    <style>
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+        body {
+            background-color: #f1f5f9;
+            color: #1e293b;
+            line-height: 1.6;
+        }
+         .skip-link {
+            position: absolute;
+            left: -999px;
+            top: 10px;
+            background: #172554;
+            color: white;
+            padding: 12px;
+            z-index: 1000;
+        }
+        .skip-link:focus {
+            left: 10px;
+        }
+        
+        header {
+            background-color: #172554;
+            color: white;
+            padding: 25px 40px;
+        }
+        header h1 {
+            margin-bottom: 5px;
+        }
+        
+        nav {
+            background-color: white;
+            padding: 15px 40px;
+            border-bottom: 2px solid #cbd5e1;
+        }
+        nav ul {
+            display: flex;
+            list-style: none;
+            flex-wrap: wrap;
+            gap: 25px;
+        }
+        nav a {
+            color: #172554;
+            font-weight: bold;
+            text-decoration: none;
+        }
+        nav a:hover {
+            color: #2563eb;
+            text-decoration: underline;
+        }
+         a:focus-visible,
+        button:focus-visible,
+        input:focus-visible,
+        select:focus-visible,
+        textarea:focus-visible {
+            outline: 3px solid #f59e0b;
+            outline-offset: 4px;
+        }
+            main {
+            max-width: 1200px;
+            margin: auto;
+            padding: 30px;
+        }
+        section {
+            background: white;
+            padding: 25px;
+            margin-bottom: 25px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px #00000010;
+        }
+        h2 {
+            color: #172554;
+            margin-bottom: 15px;
+        }
+          .dashboard {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+        .card {
+            background-color: #eff6ff;
+            padding: 20px;
+            border-radius: 8px;
+            border-left: 5px solid #2563eb;
+        }
+        .card h3 {
+            font-size: 16px;
+        }
+        .card p {
+            font-size: 25px;
+            font-weight: bold;
+            color: #1d4ed8;
+        }
+          table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        caption {
+            text-align: left;
+            font-weight: bold;
+            padding: 10px 0;
+        }
+        th, td {
+            border: 1px solid #cbd5e1;
+            padding: 12px;
+            text-align: left;
+        }
+        th {
+            background-color: #dbeafe;
+        }
+    
+        button {
+            background-color: #1d4ed8;
+            color: white;
+            border: none;
+            padding: 12px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            margin-top: 15px;
+        }
+        button:hover {
+            background-color: #172554;
+        }
+           article {
+            background-color: #eff6ff;
+            padding: 15px;
+            margin-bottom: 12px;
+            border-left: 4px solid #2563eb;
+        }
+           form {
+            max-width: 600px;
+        }
+        .form-group {
+            margin-bottom: 18px;
+        }
+        label {
+            display: block;
+            font-weight: bold;
+            margin-bottom: 6px;
+        }
+        .required {
+            color: #b91c1c;
+        }
+        input, select, textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #64748b;
+            border-radius: 5px;
+            font-size: 16px;
+        }
+        .help-text {
+            font-size: 13px;
+            color: #475569;
+            margin-top: 4px;
+        }
+        #feedbackMessage {
+            margin-top: 15px;
+            padding: 12px;
+            display: none;
+            background-color: #dcfce7;
+            color: #14532d;
+            border-radius: 5px;
+        }
+           footer {
+            background-color: #172554;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+          @media (max-width: 768px) {
+            header {
+                padding: 20px;
+            }
+            nav {
+                padding: 15px 20px;
+            }
+            nav ul {
+                gap: 15px;
+            }
+            main {
+                padding: 15px;
+            }
+            .dashboard {
+                grid-template-columns: 1fr;
+            }
+            section {
+                overflow-x: auto;
+            }
+        }
+           @media (prefers-reduced-motion: reduce) {
+           
+            *,
+            *::before,
+            *::after {
+                scroll-behavior: auto !important;
+                transition: none !important;
+            }
+        }
+    </style>
+</head>
+<body>
+        <a href="#main-content" class="skip-link">
+        Skip to main content
+    </a>
+    
+    <header>
+        <h1>College Student Portal</h1>
+        <p>Welcome to the College Management System</p>
+        <img
+            src="collage.png"
+            alt="College portal logo"
+            width="80"
+            height="80">
+    </header>
+        <nav aria-label="Main navigation">
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#dashboard">Dashboard</a></li>
+            <li><a href="#courses">Courses</a></li>
+            <li><a href="#timetable">Timetable</a></li>
+            <li><a href="#announcements">Notices</a></li>
+            <li><a href="#feedback">Feedback</a></li>
+        </ul>
+    </nav>
+       <main id="main-content">
+         <section id="home" aria-labelledby="welcome-heading">
+            <h2 id="welcome-heading">
+                Welcome to Your Student Portal!
+            </h2>
+            <p>
+                Access your academic information,
+                courses and college announcements
+                in one place.
+            </p>
+        </section>
+           <section id="dashboard"
+                 aria-labelledby="dashboard-heading">
+            <h2 id="dashboard-heading">My Dashboard</h2>
+            <div class="dashboard">
+                <article class="card">
+                    <h3>Enrolled Courses</h3>
+                    <p>05</p>
+                    <span>Currently registered courses</span>
+                </article>
+                <article class="card">
+                    <h3>Attendance</h3>
+                    <p>85%</p>
+                    <span>Overall attendance</span>
+                </article>
+                <article class="card">
+                    <h3>Pending Assignments</h3>
+                    <p>03</p>
+                    <span>Assignments to complete</span>
+                </article>
+            </div>
+        </section>
+          <section id="courses"
+                 aria-labelledby="courses-heading">
+            <h2 id="courses-heading">My Courses</h2>
+            <table>
+                <caption>Currently Enrolled Courses</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Course Name</th>
+                        <th scope="col">Course Code</th>
+                        <th scope="col">Credits</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Fundamentals of Computer Science</td>
+                        <td>FCS101</td>
+                        <td>4</td>
+                    </tr>
+                    <tr>
+                        <td>Introduction to Web Technology</td>
+                        <td>IWT102</td>
+                        <td>3</td>
+                    </tr>
+                    <tr>
+                        <td>Mathematics</td>
+                        <td>MAT103</td>
+                        <td>4</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+            <section id="timetable"
+                 aria-labelledby="timetable-heading">
+            <h2 id="timetable-heading">Class Timetable</h2>
+            <table>
+                <caption>Weekly Class Schedule</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Day</th>
+                        <th scope="col">Subject</th>
+                        <th scope="col">Time</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Monday</td>
+                        <td>Mathematics</td>
+                        <td>9:00 AM</td>
+                    </tr>
+                    <tr>
+                        <td>Tuesday</td>
+                        <td>Programming in C</td>
+                        <td>10:00 AM</td>
+                    </tr>
+                    <tr>
+                        <td>Wednesday</td>
+                        <td>Web Technology</td>
+                        <td>11:00 AM</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+            <section id="announcements"
+                 aria-labelledby="announcement-heading">
+            <h2 id="announcement-heading">
+                Latest Announcements
+            </h2>
+            <article>
+                <h3>Assignment Submission</h3>
+                <p>
+                    Submit your Web Technology assignment
+                    before the deadline.
+                </p>
+            </article>
+            <article>
+                <h3>Upcoming Examination</h3>
+                <p>
+                    Internal examinations will be
+                    conducted next month.
+                </p>
+            </article>
+            <article>
+                <h3>College Event</h3>
+                <p>
+                    Annual cultural fest registration
+                    is now open.
+                </p>
+            </article>
+        </section>
+            <section id="feedback"
+                 aria-labelledby="feedback-heading">
+            <h2 id="feedback-heading">Student Feedback Form</h2>
+            <p>
+                Please complete the form below
+                to share your suggestions.
+            </p>
+            <form id="feedbackForm">
+                <div class="form-group">
+                    <label for="studentName">
+                        Student Name
+                        <span class="required">(Required)</span>
+                    </label>
+                    <input
+                        type="text"
+                        id="studentName"
+                        name="studentName"
+                        placeholder="Enter your full name"
+                        autocomplete="name"
+                        required>
+                </div>
+                <div class="form-group">
+                    <label for="studentEmail">
+                        Email Address
+                        <span class="required">(Required)</span>
+                    </label>
+                    <input
+                        type="email"
+                        id="studentEmail"
+                        name="studentEmail"
+                        placeholder="example@email.com"
+                        autocomplete="email"
+                        required>
+                    <p class="help-text">
+                        Enter a valid email address.
+                    </p>
+                </div>
+                <div class="form-group">
+                    <label for="category">
+                        Feedback Category
+                    </label>
+                    <select id="category"
+                            name="category"
+                            required>
+                        <option value="">Select a category</option>
+                        <option value="academics">Academics</option>
+                        <option value="faculty">Faculty</option>
+                        <option value="infrastructure">Infrastructure</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="comments">
+                        Your Feedback
+                        <span class="required">(Required)</span>
+                    </label>
+                    <textarea
+                        id="comments"
+                        name="comments"
+                        rows="5"
+                        placeholder="Write your suggestions here..."
+                        required></textarea>
+                </div>
+                <button type="submit">
+                    Submit Feedback
+                </button>
+            </form>
+                <div id="feedbackMessage"
+                 role="status"
+                 aria-live="polite"
+                 tabindex="-1">
+            </div>
+        </section>
+    </main>
+        <footer>
+        <p>
+            &copy; 2026 College Student Portal.
+            All Rights Reserved.
+        </p>
+        <p>Designed for Students</p>
+    </footer>
+</body>
+</html>

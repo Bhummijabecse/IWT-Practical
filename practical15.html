@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Creative Café</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #fff8f0;
+        }
+
+        header {
+            background-color: #4b2e2e;
+            color: white;
+            text-align: center;
+            padding: 30px;
+        }
+
+        header h1 {
+            font-size: 35px;
+        }
+
+        nav {
+            background-color: #754c24;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            font-size: 18px;
+        }
+
+        nav a:hover {
+            color: yellow;
+            text-decoration: underline;
+        }
+
+        h2 {
+            text-align: center;
+            margin: 30px;
+            color: #4b2e2e;
+        }
+
+        h2::before {
+            content: "☕ ";
+            color: brown;
+        }
+
+        h2::after {
+            content: " ☕";
+            color: brown;
+        }
+
+        .menu {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+            padding: 20px;
+        }
+
+        .card {
+            width: 250px;
+            background-color: white;
+            padding: 20px;
+            border: 2px solid #d2b48c;
+            border-radius: 10px;
+            text-align: center;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: scale(1.05);
+            background-color: #fff0dc;
+            box-shadow: 0 5px 15px gray;
+        }
+
+        .card h3 {
+            color: #754c24;
+            margin: 15px;
+        }
+
+        .card p {
+            color: #555;
+            margin-bottom: 15px;
+        }
+
+        .card h3::after {
+            content: " ★";
+            color: orange;
+        }
+
+        button {
+            background-color: #754c24;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #4b2e2e;
+        }
+
+        button:active {
+            background-color: orange;
+            transform: scale(0.95);
+        }
+
+        .card:first-child {
+            border: 3px solid orange;
+        }
+
+        footer {
+            background-color: #4b2e2e;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 30px;
+        }
+
+        footer p::before {
+            content: "© ";
+        }
+
+        @media (max-width: 600px) {
+            .menu {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 8px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Creative Café</h1>
+        <p>Fresh Coffee, Fresh Mood!</p>
+    </header>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Menu</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+    </nav>
+
+    <h2>Our Special Menu</h2>
+
+    <div class="menu">
+
+        <div class="card">
+            <h3>Cappuccino</h3>
+            <p>Rich coffee with creamy milk foam.</p>
+            <p>Price: ₹120</p>
+            <button>Order Now</button>
+        </div>
+
+        <div class="card">
+            <h3>Cold Coffee</h3>
+            <p>Refreshing chilled coffee.</p>
+            <p>Price: ₹150</p>
+            <button>Order Now</button>
+        </div>
+
+        <div class="card">
+            <h3>Chocolate Cake</h3>
+            <p>Delicious soft chocolate cake.</p>
+            <p>Price: ₹180</p>
+            <button>Order Now</button>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>Creative Café. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>

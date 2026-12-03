@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore World</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f7f6;
+        }
+        header {
+            background-color: #12372A;
+            color: white;
+            text-align: center;
+            padding: 30px;
+        }
+        header h1 {
+            font-size: 35px;
+            animation: slideDown 1.5s ease;
+        }
+        header p {
+            margin-top: 10px;
+        }
+        nav {
+            background-color: #436850;
+            padding: 15px;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            transition: color 0.3s;
+        }
+        nav a:hover {
+            color: yellow;
+        }
+        h2 {
+            text-align: center;
+            margin: 30px;
+            color: #12372A;
+        }
+        .container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+            padding: 20px;
+        }
+        .card {
+            background-color: white;
+            width: 280px;
+            padding: 15px;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px gray;
+            transition: transform 0.4s, box-shadow 0.4s;
+            animation: fadeIn 1.5s ease;
+        }
+        .card:hover {
+            transform: translateY(-10px) scale(1.03);
+            box-shadow: 0 10px 20px gray;
+        }
+        .card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 10px;
+            transition: transform 0.5s;
+        }
+        .card img:hover {
+            transform: scale(1.08);
+        }
+        .card h3 {
+            color: #12372A;
+            margin: 15px 0;
+        }
+        .card p {
+            color: #555;
+            line-height: 1.5;
+        }
+        button {
+            background-color: #12372A;
+            color: white;
+            padding: 12px 20px;
+            border: none;
+            border-radius: 6px;
+            margin-top: 15px;
+            cursor: pointer;
+            transition: background-color 0.3s, transform 0.3s;
+        }
+        button:hover {
+            background-color: #436850;
+            transform: scale(1.1);
+        }
+        @keyframes slideDown {
+            from {
+                opacity: 0;
+                transform: translateY(-50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+            to {
+                opacity: 1;
+            }
+        }
+        footer {
+            background-color: #12372A;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 30px;
+            animation: fadeIn 2s ease;
+        }
+        @media (max-width: 600px) {
+            .container {
+                flex-direction: column;
+                align-items: center;
+            }
+            .card {
+                width: 90%;
+            }
+            header h1 {
+                font-size: 26px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>EXPLORE WORLD</h1>
+        <p>Discover Beautiful Places Around You</p>
+    </header>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Destinations</a>
+        <a href="#">Gallery</a>
+        <a href="#">Contact</a>
+    </nav>
+    <h2>Popular Destinations</h2>
+    <div class="container">
+        <div class="card">
+            <img src="Beautiful Mountains.jpg" alt="Mountains">
+            <h3>Beautiful Mountains</h3>
+            <p>
+                Explore peaceful mountains and enjoy
+                beautiful natural scenery.
+            </p>
+            <button>Explore More</button>
+        </div>
+        <div class="card">
+            <img src="Beautiful Beaches.jpg" alt="Beach">
+            <h3>Beautiful Beaches</h3>
+            <p>
+                Experience relaxing beaches and
+                enjoy the beauty of the ocean.
+            </p>
+            <button>Explore More</button>
+        </div>
+        <div class="card">
+            <img src="Modern Citie.jpg" alt="City">
+            <h3>Modern Cities</h3>
+            <p>
+                Discover amazing cities and explore
+                their culture and lifestyle.
+            </p>
+            <button>Explore More</button>
+        </div>
+    </div>
+    <footer>
+        <p>Explore World | Discover New Experiences</p>
+    </footer>
+</body>
+</html>

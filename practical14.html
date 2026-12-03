@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Daily News Portal</title>
+
+    <!-- Viewport Meta Tag -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+
+        /* Universal Selector */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            font-size: 1rem;
+        }
+
+        /* Header */
+        header {
+            background-color: #142850;
+            color: white;
+            text-align: center;
+            padding: 2rem;
+            width: 100%;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+        }
+
+        /* Navigation Bar */
+        nav {
+            background-color: #27496d;
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            padding: 1rem;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-size: 1.1rem;
+        }
+
+        /* Main Container */
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 2rem auto;
+            display: flex;
+            gap: 2rem;
+        }
+
+        /* News Section */
+        .news {
+            width: 70%;
+        }
+
+        .news-card {
+            background-color: white;
+            padding: 1.5rem;
+            margin-bottom: 1.5rem;
+            border-radius: 10px;
+        }
+
+        .news-card img {
+            width: 100%;
+            height: 30vh;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        .news-card h2 {
+            font-size: 1.5rem;
+            margin: 1rem 0;
+        }
+
+        .news-card p {
+            font-size: 1rem;
+            line-height: 1.6;
+        }
+
+        /* Sidebar */
+        .sidebar {
+            width: 30%;
+            background-color: white;
+            padding: 1.5rem;
+            border-radius: 10px;
+            height: fit-content;
+        }
+
+        .sidebar h2 {
+            margin-bottom: 1rem;
+        }
+
+        .sidebar p {
+            margin-bottom: 1rem;
+        }
+
+        /* Tablet Breakpoint */
+        @media (max-width: 900px) {
+
+            .container {
+                width: 95%;
+                gap: 1rem;
+            }
+
+            .news {
+                width: 65%;
+            }
+
+            .sidebar {
+                width: 35%;
+            }
+
+            header h1 {
+                font-size: 2rem;
+            }
+        }
+
+        /* Mobile Breakpoint */
+        @media (max-width: 600px) {
+
+            header {
+                padding: 1.5rem;
+            }
+
+            header h1 {
+                font-size: 1.7rem;
+            }
+
+            nav {
+                flex-direction: column;
+                align-items: center;
+                gap: 1rem;
+            }
+
+            .container {
+                width: 95%;
+                flex-direction: column;
+            }
+
+            .news {
+                width: 100%;
+            }
+
+            .sidebar {
+                width: 100%;
+            }
+
+            .news-card img {
+                height: 25vh;
+            }
+
+            .news-card h2 {
+                font-size: 1.2rem;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>DAILY NEWS</h1>
+        <p>Your Daily Source of Information</p>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Politics</a>
+        <a href="#">Sports</a>
+        <a href="#">Technology</a>
+        <a href="#">Entertainment</a>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="container">
+
+        <!-- News Articles -->
+        <div class="news">
+
+            <div class="news-card">
+                <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=800" alt="Newspaper">
+
+                <h2>Latest National News</h2>
+
+                <p>
+                    Read the latest updates and important
+                    developments from across the country.
+                    Stay informed with Daily News.
+                </p>
+            </div>
+
+            <div class="news-card">
+                <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=800" alt="Technology">
+
+                <h2>Technology Updates</h2>
+
+                <p>
+                    Discover the latest technology trends,
+                    innovations, and digital developments
+                    happening around the world.
+                </p>
+            </div>
+
+            <div class="news-card">
+                <img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=800" alt="Sports">
+
+                <h2>Sports Highlights</h2>
+
+                <p>
+                    Get the latest sports news, match
+                    highlights, and updates from your
+                    favourite sporting events.
+                </p>
+            </div>
+
+        </div>
+
+        <!-- Sidebar -->
+        <div class="sidebar">
+
+            <h2>Trending News</h2>
+
+            <p>1. Latest Education Updates</p>
+            <p>2. Technology Developments</p>
+            <p>3. International News</p>
+            <p>4. Sports Headlines</p>
+            <p>5. Entertainment News</p>
+
+        </div>
+
+    </div>
+
+</body>
+</html>

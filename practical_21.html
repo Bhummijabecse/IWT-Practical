@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Tech Fest 2026</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f3f4f6;
+            color: #333333;
+            line-height: 1.5;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        header {
+            background-color: #1f2937;
+            color: #ffffff;
+            padding: 15px 0;
+            text-align: center;
+        }
+
+        header h1 {
+            margin-bottom: 10px;
+            font-size: 24px;
+        }
+
+        nav a {
+            color: #38bdf8;
+            text-decoration: none;
+            margin: 0 10px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        .hero {
+            background-color: #ffffff;
+            border: 1px solid #e5e7eb;
+            border-radius: 6px;
+            padding: 30px;
+            margin: 20px 0;
+            text-align: center;
+        }
+
+        .hero h2 {
+            margin-bottom: 10px;
+            color: #111827;
+        }
+
+        .hero p {
+            color: #4b5563;
+            margin-bottom: 20px;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: #2563eb;
+            color: #ffffff;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 4px;
+            font-weight: bold;
+        }
+
+        .btn:hover {
+            background-color: #1d4ed8;
+        }
+
+        .section-title {
+            font-size: 20px;
+            margin: 30px 0 15px;
+            border-bottom: 2px solid #3b82f6;
+            padding-bottom: 5px;
+            color: #1f2937;
+        }
+
+        .event-list {
+            background-color: #ffffff;
+            border: 1px solid #e5e7eb;
+            border-radius: 6px;
+            padding: 15px;
+        }
+
+        .event-item {
+            padding: 15px 0;
+            border-bottom: 1px solid #f3f4f6;
+        }
+
+        .event-item:last-child {
+            border-bottom: none;
+        }
+
+        .event-item h3 {
+            color: #2563eb;
+            margin-bottom: 5px;
+        }
+
+        .event-item p {
+            color: #4b5563;
+            font-size: 14px;
+        }
+
+        .media-section {
+            background-color: #ffffff;
+            border: 1px solid #e5e7eb;
+            border-radius: 6px;
+            padding: 20px;
+            margin: 20px 0;
+            text-align: center;
+        }
+
+        .media-section video {
+            width: 100%;
+            max-width: 600px;
+            border-radius: 4px;
+            margin-top: 15px;
+        }
+
+        .form-section {
+            background-color: #ffffff;
+            border: 1px solid #e5e7eb;
+            border-radius: 6px;
+            padding: 20px;
+            margin: 20px 0;
+        }
+
+        .form-group {
+            margin-bottom: 15px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+
+        .form-group input,
+        .form-group select {
+            width: 100%;
+            padding: 8px;
+            border: 1px solid #cccccc;
+            border-radius: 4px;
+        }
+
+        .submit-btn {
+            width: 100%;
+            background-color: #10b981;
+            color: #ffffff;
+            padding: 10px;
+            border: none;
+            border-radius: 4px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .submit-btn:hover {
+            background-color: #059669;
+        }
+
+        footer {
+            background-color: #1f2937;
+            color: #9ca3af;
+            text-align: center;
+            padding: 15px 0;
+            margin-top: 40px;
+            font-size: 12px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="container">
+            <h1>TechNova Fest 2026</h1>
+            <nav>
+                <a href="#events">Schedule</a>
+                <a href="#promo">Teaser</a>
+                <a href="#register">Register</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="container">
+        <div class="hero">
+            <h2>Welcome to the Annual Fest</h2>
+            <p>A simple 3-day event featuring development hackathons, robotics games, and live music stages.</p>
+            <a href="#register" class="btn">Get Pass Now</a>
+        </div>
+    </section>
+
+    <section id="events" class="container">
+        <h2 class="section-title">Event Schedule</h2>
+        <div class="event-list">
+
+            <div class="event-item">
+                <h3>1. AI Hackathon</h3>
+                <p>A 36-hour sprint where students build web-based AI tools with cloud assistance.</p>
+            </div>
+
+            <div class="event-item">
+                <h3>2. RoboWars</h3>
+                <p>A competitive arena event where remote-controlled bots fight for the top rank.</p>
+            </div>
+
+            <div class="event-item">
+                <h3>3. Live DJ Concert</h3>
+                <p>A cultural music night with band performances, lights, and open-air dance stages.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="promo" class="container">
+        <div class="media-section">
+            <h2 class="section-title" style="margin-top: 0;">Festival Promo Teaser</h2>
+            <p>Watch short clips of highlights from our last college event.</p>
+            <video controls preload="metadata"
+                poster="event.jpg">
+                <source src="event-audio.mp3"
+                    type="video/mp4">
+                Your browser does not support video playback.
+            </video>
+        </div>
+    </section>
+
+    <section id="register" class="container">
+        <div class="form-section">
+            <h2 style="margin-bottom: 15px; text-align: center;">Register Here</h2>
+            <form action="#" method="POST">
+
+                <div class="form-group">
+                    <label for="name">Your Name</label>
+                    <input type="text" id="name" name="name" required placeholder="Name">
+                </div>
+
+                <div class="form-group">
+                    <label for="email">College Email</label>
+                    <input type="email" id="email" name="email" required placeholder="student@college.edu">
+                </div>
+
+                <div class="form-group">
+                    <label for="pass">Select Pass Type</label>
+                    <select id="pass" name="pass" required>
+                        <option value="">-- Choose Option --</option>
+                        <option value="hack">Hackathon Entry</option>
+                        <option value="robot">RoboWars Entry</option>
+                        <option value="all">Full Day Access</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="submit-btn">Complete Register</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 TechNova College Committee. All rights reserved.</p>
+            <p style="margin-top: 5px;">Tested on: Chrome • Firefox • Safari • Edge</p>
+        </div>
+    </footer>
+
+</body>
+
+</html>
